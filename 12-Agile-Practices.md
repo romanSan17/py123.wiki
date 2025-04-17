@@ -84,7 +84,7 @@ Project Overview: A console-based simulation game where the player manages resou
 
 * Set up rules for resource distribution.
 
-1. Iterations:
+2. Iterations:
 
 * Iteration 1: Basic level and resource setup. Classes: Platform, Resource.
 
