@@ -42,15 +42,15 @@ The incremental development model is based on adding functionality to the produc
 
 ### Main Stages
 
-### Requirements: The first stage involves gathering the basic requirements for the product.
+* Requirements: The first stage involves gathering the basic requirements for the product.
 
-### Design: The system architecture is defined, and the main components are designed.
+* Design: The system architecture is defined, and the main components are designed.
 
-### Increment Development: Each increment involves developing new features that are added to the existing product.
+* Increment Development: Each increment involves developing new features that are added to the existing product.
 
-### Testing: Each increment is tested for correctness.
+* Testing: Each increment is tested for correctness.
 
-### Deployment: After testing, the increment is deployed into the system.
+* Deployment: After testing, the increment is deployed into the system.
 
 ## Example of Increments
 An example of the incremental approach could be the development of a taxi-ordering mobile app. In the first stage, basic functionality for submitting requests is created. In the second stage, integration with maps for tracking routes is added. In the third stage, the payment feature is introduced, and so on. Each increment adds new functionality, but a working product is already available.
