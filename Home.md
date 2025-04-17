@@ -8,46 +8,46 @@ Iteratsiooni peamine eesmärk on täiustada toodet ringhaaval, testida juba teht
 
 ------------------------------------------------------------------------------------------------------
 
-Theoretical Part
-Understanding the VUCA World
+# Theoretical Part
+## Understanding the VUCA World
 VUCA stands for:
 
-Volatility – Rapid and unexpected changes.
+* Volatility – Rapid and unexpected changes.
 
-Uncertainty – Difficulty predicting the future.
+* Uncertainty – Difficulty predicting the future.
 
-Complexity – Many interconnected factors.
+* Complexity – Many interconnected factors.
 
-Ambiguity – Lack of clarity and multiple interpretations.
+* Ambiguity – Lack of clarity and multiple interpretations.
 
 Application: Agile and Scrum methodologies are designed to thrive in VUCA environments by promoting adaptability and fast response to change.
 
-12 Principles of Agile
-Customer satisfaction through early and continuous delivery of valuable software.
+# 12 Principles of Agile
+1. Customer satisfaction through early and continuous delivery of valuable software.
 
-Welcome changing requirements, even late in development.
+1. Welcome changing requirements, even late in development.
 
-Deliver working software frequently.
+1. Deliver working software frequently.
 
-Business people and developers must work together daily.
+1. Business people and developers must work together daily.
 
-Build projects around motivated individuals.
+1. Build projects around motivated individuals.
 
-Face-to-face communication is the most effective method.
+1. Face-to-face communication is the most effective method.
 
-Working software is the primary measure of progress.
+1. Working software is the primary measure of progress.
 
-Maintain a sustainable development pace.
+1. Maintain a sustainable development pace.
 
-Continuous attention to technical excellence and good design.
+1. Continuous attention to technical excellence and good design.
 
-Simplicity — maximizing the amount of work not done — is essential.
+1. Simplicity — maximizing the amount of work not done — is essential.
 
-Self-organizing teams produce the best results.
+1. Self-organizing teams produce the best results.
 
-Regular reflection and adaptation to improve effectiveness.
+1. Regular reflection and adaptation to improve effectiveness.
 
-Methodology Comparison
+# Methodology Comparison
 Agile Methodologies:
 
 Adaptive and flexible.
@@ -68,25 +68,25 @@ Linear planning and execution.
 
 Hierarchical team structure.
 
-Key Concepts:
-KISS Principle (Keep It Simple, Stupid)
+# Key Concepts:
+## KISS Principle (Keep It Simple, Stupid)
 Focus on simplicity in code and design.
 
 Easier to read, test, and maintain.
 
 Example: Start with basic password login instead of adding 2FA immediately.
 
-CI/CD (Continuous Integration / Continuous Deployment)
+## CI/CD (Continuous Integration / Continuous Deployment)
 Frequent integration and automated testing.
 
 Immediate deployment of working features.
 
 Ensures fast delivery and feedback loops in Agile projects.
 
-Practical Part: Hierarchical Resource Management Game
+# Practical Part: Hierarchical Resource Management Game
 Project Overview: A console-based simulation game where the player manages resources across multiple levels. Higher levels receive more resources, while lower levels face scarcity.
 
-Development Phases:
+### Development Phases:
 
 Requirements & Planning:
 
