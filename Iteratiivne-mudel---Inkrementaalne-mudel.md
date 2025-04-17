@@ -68,3 +68,5 @@ An example of the incremental approach could be the development of a taxi-orderi
 * Integration Problems: Sometimes integrating new increments with existing parts of the system can cause issues.
 
 * Uncertainty of Final Product: It can be difficult to predict exactly what the final product will look like since it evolves gradually.
+![image](https://github.com/user-attachments/assets/ebe53762-308c-461d-9a7b-bddd543e26b0)
+
