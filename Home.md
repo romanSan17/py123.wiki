@@ -69,14 +69,14 @@ Application: Agile and Scrum methodologies are designed to thrive in VUCA enviro
 * Hierarchical team structure.
 
 # Key Concepts:
-## KISS Principle (Keep It Simple, Stupid)
-Focus on simplicity in code and design.
+### KISS Principle (Keep It Simple, Stupid)
+* Focus on simplicity in code and design.
 
-Easier to read, test, and maintain.
+* Easier to read, test, and maintain.
 
-Example: Start with basic password login instead of adding 2FA immediately.
+* Example: Start with basic password login instead of adding 2FA immediately.
 
-## CI/CD (Continuous Integration / Continuous Deployment)
+### CI/CD (Continuous Integration / Continuous Deployment)
 * Frequent integration and automated testing.
 
 * Immediate deployment of working features.
@@ -88,28 +88,28 @@ Project Overview: A console-based simulation game where the player manages resou
 
 ### Development Phases:
 
-Requirements & Planning:
+1. Requirements & Planning:
 
-Define number of levels (e.g., 10).
+* Define number of levels (e.g., 10).
 
-Set up rules for resource distribution.
+* Set up rules for resource distribution.
 
-Iterations:
+1. Iterations:
 
-Iteration 1: Basic level and resource setup. Classes: Platform, Resource.
+* Iteration 1: Basic level and resource setup. Classes: Platform, Resource.
 
-Iteration 2: Add logic for moving resources down the hierarchy.
+* Iteration 2: Add logic for moving resources down the hierarchy.
 
-Iteration 3: Enable player decisions and simulate survival logic.
+* Iteration 3: Enable player decisions and simulate survival logic.
 
-Discussion Points:
+### Discussion Points:
 
-Are class responsibilities clearly defined?
+* Are class responsibilities clearly defined?
 
-Can features be added without major code rewrites?
+* Can features be added without major code rewrites?
 
-Is the logic simple and modular?
+* Is the logic simple and modular?
 
-Are critical variables well-chosen?
+* Are critical variables well-chosen?
 
-Do tests simulate realistic scenarios?
+* Do tests simulate realistic scenarios?
