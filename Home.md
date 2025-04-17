@@ -48,25 +48,25 @@ Application: Agile and Scrum methodologies are designed to thrive in VUCA enviro
 1. Regular reflection and adaptation to improve effectiveness.
 
 # Methodology Comparison
-Agile Methodologies:
+### Agile Methodologies:
 
-Adaptive and flexible.
+* Adaptive and flexible.
 
-Client collaboration is ongoing.
+* Client collaboration is ongoing.
 
-Iterative development.
+* Iterative development.
 
-Flat, self-organizing teams.
+* Flat, self-organizing teams.
 
-Traditional Methodologies:
+### Traditional Methodologies:
 
-Rigid structure and fixed stages.
+* Rigid structure and fixed stages.
 
-Client involved mainly at the beginning.
+* Client involved mainly at the beginning.
 
-Linear planning and execution.
+* Linear planning and execution.
 
-Hierarchical team structure.
+* Hierarchical team structure.
 
 # Key Concepts:
 ## KISS Principle (Keep It Simple, Stupid)
@@ -77,11 +77,11 @@ Easier to read, test, and maintain.
 Example: Start with basic password login instead of adding 2FA immediately.
 
 ## CI/CD (Continuous Integration / Continuous Deployment)
-Frequent integration and automated testing.
+* Frequent integration and automated testing.
 
-Immediate deployment of working features.
+* Immediate deployment of working features.
 
-Ensures fast delivery and feedback loops in Agile projects.
+* Ensures fast delivery and feedback loops in Agile projects.
 
 # Practical Part: Hierarchical Resource Management Game
 Project Overview: A console-based simulation game where the player manages resources across multiple levels. Higher levels receive more resources, while lower levels face scarcity.
