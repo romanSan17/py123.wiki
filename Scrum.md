@@ -11,7 +11,7 @@ Scrum is an agile project management framework that helps teams organize and man
 
 * Work Process: No new tasks are added during the sprint unless urgent. Daily stand-up meetings ensure focus.
 
-1. Roles in Scrum
+2. Roles in Scrum
 
 * Product Owner: Responsible for vision, requirements, and managing the backlog.
 
@@ -19,7 +19,7 @@ Scrum is an agile project management framework that helps teams organize and man
 
 * Development Team: Executes tasks and completes sprint goals.
 
-1. Scrum Artifacts
+3. Scrum Artifacts
 
 * Product Backlog: A list of all project tasks managed by the product owner.
 
