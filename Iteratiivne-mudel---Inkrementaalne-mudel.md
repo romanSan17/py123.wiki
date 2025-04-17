@@ -1,4 +1,5 @@
 # Iterative Model
+![image](https://github.com/user-attachments/assets/a543d612-a309-447f-af13-b712735a6450)
 
 ## Definition in Your Own Words
 The iterative software development model involves creating a product through several repeated cycles (iterations). Each cycle includes planning, development, testing, and analysis phases. With each new cycle, the product is improved and refined.
@@ -36,6 +37,7 @@ In the development of an e-commerce web application, the team might start with a
 * Requires Significant Resources for Feedback: To fully utilize the iterative model, feedback needs to be constantly gathered and analyzed, which requires additional time and effort.
 
 # Incremental Model
+![image](https://github.com/user-attachments/assets/8f2485a0-499a-4b1a-b885-12444b92ed60)
 
 ## Definition in Your Own Words
 The incremental development model is based on adding functionality to the product step by step. Each new phase (increment) represents a working version of the product with added functionality that will be further improved. Each increment is developed with the previous one in mind.
