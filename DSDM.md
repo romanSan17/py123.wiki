@@ -4,6 +4,8 @@
 
 DSDM (Dynamic Systems Development Method) is an Agile methodology focused on fast and flexible system development, ensuring quality and business value. It is one of the first Agile frameworks, developed in the 1990s in response to the need to structure rapid development processes (RAD – Rapid Application Development).
 
+![{9AE5F2D5-DD76-4CF9-B204-1EEA37ACBDDE}](https://github.com/user-attachments/assets/ccdc7c9b-4ac4-422e-915f-5ad4f21e86fb)
+
 ### Main Goals of DSDM
 
 1. Business Value Focus: The most critical features are delivered first.
