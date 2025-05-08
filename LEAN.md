@@ -1,5 +1,6 @@
 # Lean Project Management Summary
 
+![{4AB423B3-69F6-49B2-A24E-E7B27BB1B499}](https://github.com/user-attachments/assets/38525f1f-ebab-4fe1-9467-aacc6d914d16)
 
 ### Introduction
 
