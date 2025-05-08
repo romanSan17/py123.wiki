@@ -42,13 +42,13 @@ DSDM divides the project into 4 phases:
 
 1. Feasibility and Foundations:
 
-* 1. 1. Feasibility: Determines if the project is viable.
+* Feasibility: Determines if the project is viable.
 
-* 1. 1. Foundations: Defines basic requirements and scope.
+* Foundations: Defines basic requirements and scope.
 
-1. Evolutionary Development: Work is done in iterations using prototypes, testing, and feedback.
+3. Evolutionary Development: Work is done in iterations using prototypes, testing, and feedback.
 
-1. Deployment: The final solution is released, with final testing and training.
+4. Deployment: The final solution is released, with final testing and training.
 
 ### Roles in DSDM
 
