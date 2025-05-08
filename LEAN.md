@@ -1,5 +1,6 @@
 # Lean Project Management Summary
 
+
 ### Introduction
 
 Lean Project Management is a methodology focused on reducing waste and optimizing workflow. Originating from the Toyota Production System (TPS), Lean emphasizes efficiency, value creation, and continuous improvement.
