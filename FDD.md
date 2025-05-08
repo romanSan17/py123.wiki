@@ -8,6 +8,8 @@ Feature-Driven Development (FDD) was first used in 1997 by Jeff De Luca in a lar
 
 Feature-Driven Development (FDD) is an agile methodology based on an iterative and incremental model. Its primary focus is on the continuous improvement of software features and the regular delivery of updated, working software to the client. Reporting and progress tracking are crucial at all levels of FDD.
 
+![{27237D3D-BBBC-4D72-96C4-96051C2668B5}](https://github.com/user-attachments/assets/e0949721-e847-4ad3-8d2b-d29a09dc67b1)
+
 ### FDD Lifecycle
 
 1. FDD methodology consists of five main stages:
